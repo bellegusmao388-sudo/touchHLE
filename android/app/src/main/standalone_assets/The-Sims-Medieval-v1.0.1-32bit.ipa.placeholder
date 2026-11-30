@@ -1,1 +1,2 @@
-Place "The-Sims-Medieval-v1.0.1-32bit.ipa" here named as "bundled_game.ipa" (or symlinked) to build the standalone Sims Medieval APK (-PSTANDALONE_SIMS=true).
+# Copy or symlink the decrypted IPA:
+cp "/path/to/The-Sims-Medieval-v1.0.1-32bit.ipa" "android/app/src/main/standalone_assets/bundled_game.ipa"
